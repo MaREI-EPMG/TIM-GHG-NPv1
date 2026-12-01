@@ -1,0 +1,303 @@
+{
+  "SYS_Emissions_GHG_Sector": {
+    "SYS_Emissions_GHG": {
+      "aggregation": "sum",
+      "defaultUnit": "kt CO2e",
+      "keepDimensions": "Commodity",
+      "weights": {
+        "dimension": "Commodity",
+        "values": {
+          "AGRLIVCH4": 28,
+          "EMI-FOR-DRAIN-CH4": 28,
+          "EMI-WET-DRAIN-CH4": 28,
+          "EMI-GRA-DRAIN-CH4": 28,
+          "AGRLIVN2O": 265,
+          "AGRTILN2O": 265,
+          "EMI-FOR-DRAIN-N2O": 265,
+          "EMI-WET-DRAIN-N2O": 265,
+          "EMI-GRA-DRAIN-N2O": 265,
+          "EMI-GRA-N2Oa": 265,
+          "EMI-GRA-N2Ob": 265,
+          "EMI_HWP_C": 0.003666666667
+        }
+      },
+      "seriesMap": {
+        "PWRCO2N": "GHG_PWR",
+        "INDCO2*": "GHG_IND",
+        "RSDCO2": "GHG_RSD",
+        "SRVCO2N": "GHG_SRV",
+        "TRACO2N": "GHG_TRA",
+        "SUPCO2N": "GHG_SUP",
+        "AGR*": "GHG_AGR",
+        "EMI*": "GHG_LULUCF"
+      }
+    }
+  },
+  "SYS_Emissions_GHG_Sector_Cumulative": {
+    "SYS_Emissions_GHG": {
+      "aggregation": "sum",
+      "defaultUnit": "Mt CO2e",
+      "keepDimensions": "Commodity",
+      "weights": {
+        "dimension": "Commodity",
+        "values": {
+          "AGRLIVCH4": 28,
+          "EMI-FOR-DRAIN-CH4": 28,
+          "EMI-WET-DRAIN-CH4": 28,
+          "EMI-GRA-DRAIN-CH4": 28,
+          "AGRLIVN2O": 265,
+          "AGRTILN2O": 265,
+          "EMI-FOR-DRAIN-N2O": 265,
+          "EMI-WET-DRAIN-N2O": 265,
+          "EMI-GRA-DRAIN-N2O": 265,
+          "EMI-GRA-N2Oa": 265,
+          "EMI-GRA-N2Ob": 265,
+          "EMI_HWP_C": 0.003666666667
+        }
+      },
+      "seriesMap": {
+        "PWRCO2N": "GHG_PWR",
+        "INDCO2*": "GHG_IND",
+        "RSDCO2": "GHG_RSD",
+        "SRVCO2N": "GHG_SRV",
+        "TRACO2N": "GHG_TRA",
+        "SUPCO2N": "GHG_SUP",
+        "AGR*": "GHG_AGR",
+        "EMI*": "GHG_LULUCF"
+      },
+      "cumulate": true,
+      "scale": 0.001
+    }
+  },
+  "SYS_Emissions_GHG_Gas": {
+    "SYS_Emissions_GHG": {
+      "aggregation": "sum",
+      "defaultUnit": "kt CO2e",
+      "keepDimensions": "Commodity",
+      "weights": {
+        "dimension": "Commodity",
+        "values": {
+          "AGRLIVCH4": 28,
+          "EMI-FOR-DRAIN-CH4": 28,
+          "EMI-WET-DRAIN-CH4": 28,
+          "EMI-GRA-DRAIN-CH4": 28,
+          "AGRLIVN2O": 265,
+          "AGRTILN2O": 265,
+          "EMI-FOR-DRAIN-N2O": 265,
+          "EMI-WET-DRAIN-N2O": 265,
+          "EMI-GRA-DRAIN-N2O": 265,
+          "EMI-GRA-N2Oa": 265,
+          "EMI-GRA-N2Ob": 265,
+          "EMI_HWP_C": 0.003666666667
+        }
+      },
+      "seriesMap": {
+        "*CH4": "GHG_CH4",
+        "*N2O*": "GHG_N2O",
+        "EMI*": "GHG_CO2_LULUCF",
+        "*": "GHG_CO2_ENERGY"
+      }
+    }
+  },
+  "AGR_Emissions_GHG": {
+    "SYS_Emissions_GHG": {
+      "filter": {
+        "Commodity": [
+          "AGRCO2N",
+          "AGRLIVCH4",
+          "AGRLIVN2O",
+          "AGRTILN2O"
+        ]
+      },
+      "aggregation": "sum",
+      "defaultUnit": "kt CO2e",
+      "keepDimensions": "Commodity",
+      "weights": {
+        "dimension": "Commodity",
+        "values": {
+          "AGRLIVCH4": 28,
+          "EMI-FOR-DRAIN-CH4": 28,
+          "EMI-WET-DRAIN-CH4": 28,
+          "EMI-GRA-DRAIN-CH4": 28,
+          "AGRLIVN2O": 265,
+          "AGRTILN2O": 265,
+          "EMI-FOR-DRAIN-N2O": 265,
+          "EMI-WET-DRAIN-N2O": 265,
+          "EMI-GRA-DRAIN-N2O": 265,
+          "EMI-GRA-N2Oa": 265,
+          "EMI-GRA-N2Ob": 265,
+          "EMI_HWP_C": 0.003666666667
+        }
+      },
+      "seriesMap": {
+        "AGRCO2N": "AGR_GHG_CO2N",
+        "AGRLIVCH4": "AGR_GHG_LIVCH4",
+        "AGRLIVN2O": "AGR_GHG_LIVN2O",
+        "AGRTILN2O": "AGR_GHG_TILN2O"
+      }
+    }
+  },
+  "AGR_Emissions_CH4_Livestock": {
+    "SYS_Emissions_GHG": {
+      "filter": {
+        "Commodity": [
+          "AGRLIVCH4"
+        ]
+      },
+      "aggregation": "sum",
+      "defaultUnit": "kt CH4",
+      "keepDimensions": "Process",
+      "seriesMap": {
+        "ALIVCAT1*": "AFL_LIV_DAIRY",
+        "ALIVCAT2*": "AFL_LIV_CATTLE",
+        "ALIVSHE*": "AFL_LIV_SHEEP",
+        "ALIVPIG*": "AFL_LIV_PIGS",
+        "ALIVPOU*": "AFL_LIV_POULTRY",
+        "ALIVOTH*": "AFL_LIV_OTHER"
+      }
+    }
+  },
+  "LULUCF_Emissions": {
+    "SYS_Emissions_GHG": {
+      "filter": {
+        "Commodity": [
+          "EMI-FOR-NET",
+          "EMI-FOR-DRAIN-CO2",
+          "EMI-GLB-GAIN",
+          "EMI-GLB-LOSS",
+          "EMI-GSO-NET",
+          "EMI-GDW-NET",
+          "EMI-CLB-GAIN",
+          "EMI-CLB-LOSS",
+          "EMI-CSO-NET",
+          "EMI-WLB-LOSS",
+          "EMI-WSO-NET",
+          "EMI-WET-DRAIN-CO2",
+          "EMI_HWP_C",
+          "EMI-FOR-DRAIN-CH4",
+          "EMI-FOR-DRAIN-N2O",
+          "EMI-WET-DRAIN-CH4",
+          "EMI-WET-DRAIN-N2O",
+          "EMI-GRA-DRAIN-CH4",
+          "EMI-GRA-DRAIN-N2O",
+          "EMI-GRA-N2Oa",
+          "EMI-GRA-N2Ob"
+        ]
+      },
+      "aggregation": "sum",
+      "defaultUnit": "kt CO2e",
+      "keepDimensions": "Commodity",
+      "weights": {
+        "dimension": "Commodity",
+        "values": {
+          "AGRLIVCH4": 28,
+          "EMI-FOR-DRAIN-CH4": 28,
+          "EMI-WET-DRAIN-CH4": 28,
+          "EMI-GRA-DRAIN-CH4": 28,
+          "AGRLIVN2O": 265,
+          "AGRTILN2O": 265,
+          "EMI-FOR-DRAIN-N2O": 265,
+          "EMI-WET-DRAIN-N2O": 265,
+          "EMI-GRA-DRAIN-N2O": 265,
+          "EMI-GRA-N2Oa": 265,
+          "EMI-GRA-N2Ob": 265,
+          "EMI_HWP_C": 0.003666666667
+        }
+      },
+      "seriesMap": {
+        "EMI-F*": "AFL_LULUCF_FOREST",
+        "EMI-G*": "AFL_LULUCF_GRASS",
+        "EMI-C*": "AFL_LULUCF_CROP",
+        "EMI-W*": "AFL_LULUCF_WET",
+        "EMI_HWP_C": "AFL_LULUCF_HWP"
+      }
+    }
+  },
+  "AFL_Land_Area": {
+    "AFL_Land_Use": {
+      "filter": {
+        "Attribute": [
+          "VAR_FOut"
+        ],
+        "Commodity": [
+          "CROLAND_use",
+          "GRALAND_use",
+          "FOR_Managed",
+          "WTLND_Managed"
+        ]
+      },
+      "aggregation": "sum",
+      "defaultUnit": "Mha",
+      "keepDimensions": "Commodity"
+    }
+  },
+  "AFL_Cropland_Use": {
+    "AFL_Land_Use": {
+      "filter": {
+        "Attribute": [
+          "VAR_FIn"
+        ],
+        "Commodity": [
+          "CROLAND_use"
+        ]
+      },
+      "aggregation": "sum",
+      "defaultUnit": "Mha",
+      "keepDimensions": "Process"
+    }
+  },
+  "AFL_Grassland_Use": {
+    "AFL_Land_Use": {
+      "filter": {
+        "Attribute": [
+          "VAR_FIn"
+        ],
+        "Commodity": [
+          "GRALAND_use"
+        ]
+      },
+      "aggregation": "sum",
+      "defaultUnit": "Mha",
+      "keepDimensions": "Process"
+    }
+  },
+  "AFL_Bioenergy_Crops_Area": {
+    "AFL_Land_Use": {
+      "filter": {
+        "Attribute": [
+          "VAR_FIn"
+        ],
+        "Commodity": [
+          "CRO_ENERGY",
+          "GRA_ENERGY"
+        ]
+      },
+      "aggregation": "sum",
+      "defaultUnit": "kha",
+      "keepDimensions": "Process",
+      "seriesMap": {
+        "ABIOCRP1*": "AFL_BIO_WHEAT",
+        "ABIOCRP2*": "AFL_BIO_OSR",
+        "ABIOCRP3*": "AFL_BIO_MISCANTHUS",
+        "ABIOCRP4*": "AFL_BIO_WILLOW",
+        "ABIOGAS1*": "AFL_BIO_GRASS"
+      },
+      "scale": 1000
+    }
+  },
+  "AFL_Forest_Harvest": {
+    "AFL_Land_Use": {
+      "filter": {
+        "Attribute": [
+          "VAR_FOut"
+        ],
+        "Commodity": [
+          "FORRWOOD_RAW"
+        ]
+      },
+      "aggregation": "sum",
+      "defaultUnit": "Mm3",
+      "keepDimensions": "Process"
+    }
+  }
+}
