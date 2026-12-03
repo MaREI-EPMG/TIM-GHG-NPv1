@@ -18,7 +18,8 @@
           "EMI-GRA-DRAIN-N2O": 265,
           "EMI-GRA-N2Oa": 265,
           "EMI-GRA-N2Ob": 265,
-          "EMI_HWP_C": 0.003666666667
+          "EMI_HWP_C": 0.003666666667,
+          "EMI_HWP_Sink": -0.003666666667
         }
       },
       "seriesMap": {
@@ -52,7 +53,8 @@
           "EMI-GRA-DRAIN-N2O": 265,
           "EMI-GRA-N2Oa": 265,
           "EMI-GRA-N2Ob": 265,
-          "EMI_HWP_C": 0.003666666667
+          "EMI_HWP_C": 0.003666666667,
+          "EMI_HWP_Sink": -0.003666666667
         }
       },
       "seriesMap": {
@@ -88,7 +90,8 @@
           "EMI-GRA-DRAIN-N2O": 265,
           "EMI-GRA-N2Oa": 265,
           "EMI-GRA-N2Ob": 265,
-          "EMI_HWP_C": 0.003666666667
+          "EMI_HWP_C": 0.003666666667,
+          "EMI_HWP_Sink": -0.003666666667
         }
       },
       "seriesMap": {
@@ -106,7 +109,8 @@
           "AGRCO2N",
           "AGRLIVCH4",
           "AGRLIVN2O",
-          "AGRTILN2O"
+          "AGRTILN2O",
+          "ALNDNPN2O"
         ]
       },
       "aggregation": "sum",
@@ -126,14 +130,17 @@
           "EMI-GRA-DRAIN-N2O": 265,
           "EMI-GRA-N2Oa": 265,
           "EMI-GRA-N2Ob": 265,
-          "EMI_HWP_C": 0.003666666667
+          "EMI_HWP_C": 0.003666666667,
+          "EMI_HWP_Sink": -0.003666666667,
+          "ALNDNPN2O": 265
         }
       },
       "seriesMap": {
         "AGRCO2N": "AGR_GHG_CO2N",
         "AGRLIVCH4": "AGR_GHG_LIVCH4",
         "AGRLIVN2O": "AGR_GHG_LIVN2O",
-        "AGRTILN2O": "AGR_GHG_TILN2O"
+        "AGRTILN2O": "AGR_GHG_TILN2O",
+        "ALNDNPN2O": "AGR_GHG_NPN2O"
       }
     }
   },
@@ -201,7 +208,8 @@
           "EMI-GRA-DRAIN-N2O": 265,
           "EMI-GRA-N2Oa": 265,
           "EMI-GRA-N2Ob": 265,
-          "EMI_HWP_C": 0.003666666667
+          "EMI_HWP_C": 0.003666666667,
+          "EMI_HWP_Sink": -0.003666666667
         }
       },
       "seriesMap": {
