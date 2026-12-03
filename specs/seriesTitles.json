@@ -615,5 +615,9 @@
   "AVIBJK": "Biojet kerosene (SAF)",
   "AVIPtL": "Synthetic kerosene (PtL)",
   "AVIELC": "Electricity",
-  "AVIH2": "Hydrogen"
+  "AVIH2": "Hydrogen",
+  "APFDairy": "Precision fermentation dairy",
+  "ALGBeef": "Cultivated beef",
+  "ALANPF100": "Feedstock for precision fermentation",
+  "ALANCB200": "Feedstock for cultivated beef"
 }
